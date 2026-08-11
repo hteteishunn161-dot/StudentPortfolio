@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f4f4;
+color:#333;
+transition:.5s;
+}
+
+.dark{
+background:#121212;
+color:white;
+}
+
+nav{
+background:#0077cc;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav button{
+padding:8px 15px;
+border:none;
+background:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+header{
+text-align:center;
+padding:50px;
+animation:fadeIn 2s;
+}
+
+header img{
+width:170px;
+height:170px;
+border-radius:50%;
+border:5px solid #0077cc;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+.container{
+width:85%;
+margin:auto;
+}
+
+section{
+background:white;
+padding:25px;
+margin:25px 0;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.15);
+animation:slideUp 1s;
+}
+
+.dark section{
+background:#1f1f1f;
+}
+
+h2{
+color:#0077cc;
+margin-bottom:15px;
+}
+
+.skills span{
+display:inline-block;
+background:#0077cc;
+color:white;
+padding:10px;
+margin:5px;
+border-radius:20px;
+}
+
+.projects{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.card{
+width:300px;
+border:1px solid #ddd;
+border-radius:10px;
+overflow:hidden;
+transition:.4s;
+background:white;
+}
+
+.dark .card{
+background:#2b2b2b;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+padding:10px;
+}
+
+.card p{
+padding:0 10px 15px;
+}
+
+.cv-btn{
+display:inline-block;
+padding:12px 20px;
+background:#0077cc;
+color:white;
+text-decoration:none;
+border-radius:5px;
+margin-top:10px;
+}
+
+.social a{
+display:inline-block;
+margin-right:15px;
+font-size:18px;
+text-decoration:none;
+color:#0077cc;
+font-weight:bold;
+}
+
+footer{
+background:#0077cc;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+@keyframes slideUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:10px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.projects{
+justify-content:center;
+}
+
+.card{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>My Portfolio</h2>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<button onclick="darkMode()">🌙</button>
+
+</nav>
+
+<header>
+
+<img src="student.jpg" alt="Student Photo">
+
+<h1>John Smith</h1>
+
+<h3>Second Year | Computer Science</h3>
+
+<p>Future Software Engineer & Web Developer</p>
+
+</header>
+
+<div class="container">
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+
+Hello! My name is John Smith. I am a Computer Science student interested in Web Development,
+Artificial Intelligence, Mobile Application Development, and Software Engineering.
+I enjoy learning new technologies and building useful applications.
+
+</p>
+
+<a href="CV.pdf" download class="cv-btn">⬇ Download CV</a>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Python</span>
+<span>Java</span>
+<span>MySQL</span>
+<span>Git</span>
+<span>C++</span>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Interests</h2>
+
+<ul>
+
+<li>Web Development</li>
+<li>Artificial Intelligence</li>
+<li>Machine Learning</li>
+<li>Programming</li>
+<li>Gaming</li>
+
+</ul>
+
+</section>
+
+<section id="projects">
+
+<h2>Completed Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<img src="library.jpg">
+
+<h3>Library Management System</h3>
+
+<p>Python + SQLite application for managing books and members.</p>
+
+</div>
+
+<div class="card">
+
+<img src="student-system.jpg">
+
+<h3>Student Management System</h3>
+
+<p>Java desktop application for student records.</p>
+
+</div>
+
+<div class="card">
+
+<img src="weather.jpg">
+
+<h3>Weather App</h3>
+
+<p>Responsive website using HTML, CSS and JavaScript.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<p>Email : student@email.com</p>
+
+<p>Phone : +95 912345678</p>
+
+<div class="social">
+
+<a href="https://github.com/yourusername" target="_blank">GitHub</a>
+
+<a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+
+<a href="mailto:student@email.com">Email</a>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>© 2026 Student Portfolio Website</p>
+
+</footer>
+
+<script>
+
+function darkMode(){
+
+document.body.classList.toggle("dark");
+
+}
+
+</script>
+
+</body>
+</html>
